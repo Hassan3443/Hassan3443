@@ -29,7 +29,7 @@
 <g class="wv2"><path d="M0 205 Q112 175 225 205 T450 205 T675 205 T900 205 T1125 205 T1350 205 V240 H0Z" fill="url(#w1)"/></g>
 <circle class="dot" cx="760" cy="60" r="6" fill="#38bdf8" opacity=".6"/><circle class="dot" style="animation-delay:-2s" cx="820" cy="110" r="4" fill="#22d3ee" opacity=".6"/><circle class="dot" style="animation-delay:-4s" cx="700" cy="120" r="3" fill="#a5f3fc" opacity=".6"/>
 <text x="60" y="95" class="name nm">Hassan Ashraf</text>
-<g class="l0"><clipPath id="cp0"><rect x="60" y="120" height="50" class="c0"/></clipPath><text x="60" y="152" clip-path="url(#cp0)" class="sub">Data cleaning</text></g>
-<g class="l1"><clipPath id="cp1"><rect x="60" y="120" height="50" class="c1"/></clipPath><text x="60" y="152" clip-path="url(#cp1)" class="sub">Analysis with Python &amp; SQL</text></g>
-<g class="l2"><clipPath id="cp2"><rect x="60" y="120" height="50" class="c2"/></clipPath><text x="60" y="152" clip-path="url(#cp2)" class="sub">Messy data into answers</text></g>
+<g class="l0"><clipPath id="cp0"><rect x="60" y="120" height="50" class="c0"/></clipPath><text x="60" y="152" clip-path="url(#cp0)" class="sub">AI and ML engineering</text></g>
+<g class="l1"><clipPath id="cp1"><rect x="60" y="120" height="50" class="c1"/></clipPath><text x="60" y="152" clip-path="url(#cp1)" class="sub">Models and retrieval, tested</text></g>
+<g class="l2"><clipPath id="cp2"><rect x="60" y="120" height="50" class="c2"/></clipPath><text x="60" y="152" clip-path="url(#cp2)" class="sub">Honest baselines, clear results</text></g>
 </g></svg>
