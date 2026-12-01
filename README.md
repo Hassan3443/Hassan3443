@@ -9,7 +9,7 @@ AI and machine learning engineer in the making, based in Cairo. I study computer
 Portfolio: https://hassan3443.github.io/
 
 <div align="center">
-  <img src="assets/numbers.svg" alt="5 retrieval pipelines compared, about 1M records in the churn model, 17 public repos" width="100%">
+  <img src="assets/numbers.svg" alt="5 retrieval pipelines compared, about 1M records in the churn model, 19 public repos" width="100%">
 </div>
 
 ## What I work with
