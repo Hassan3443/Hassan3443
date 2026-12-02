@@ -42,8 +42,10 @@ Portfolio: https://hassan3443.github.io/
 | [Customer and Sales Analysis](https://github.com/Hassan3443/customer-sales-analysis) | 100,000 e-commerce orders with RFM segments and discount analysis | [demo](https://hassan3443.github.io/customer-sales-analysis/) |
 | [Netflix Data Analysis](https://github.com/Hassan3443/netflix-data-analysis) | Exploratory analysis of 8,807 titles with an interactive explorer | [demo](https://hassan3443.github.io/netflix-data-analysis/) |
 | [Data Engineering Use Cases](https://github.com/Hassan3443/data-engineering-use-cases) | Thndr data engineering use case: sources, storage layer and pipeline design | [demo](https://hassan3443.github.io/data-engineering-use-cases/) |
-| [CPU Scheduling Simulator](https://github.com/Hassan3443/cpu-scheduling-project) | Round Robin vs Preemptive Priority with animated Gantt charts | [demo](https://hassan3443.github.io/cpu-scheduling-project/) |
+| [CPU Scheduling Simulator](https://github.com/Hassan3443/cpu-scheduling-project) | Five scheduling algorithms (FCFS, SJF, SRTF, Round Robin, Priority) compared on one workload, with animated Gantt charts and per-process metrics | [demo](https://hassan3443.github.io/cpu-scheduling-project/) |
 | [Library Management System](https://github.com/Hassan3443/library-management-system) | University project: requirements, UML and DFD diagrams | [demo](https://hassan3443.github.io/library-management-system/) |
+| [LINKO Landing Page](https://github.com/Hassan3443/linko-web) | Landing page for a project-based coding education brand, with a small design system and motion effects (Next.js, TypeScript, Tailwind) | [live site](https://linko-web-ochre.vercel.app) |
+| [E-commerce Sales Analysis](https://github.com/Hassan3443/ecommerce-sales-analysis) | Transactional sales analysis with Python and MySQL: revenue over time, top categories and revenue by state | repo |
 
 ## Contact
 Portfolio: https://hassan3443.github.io/  
