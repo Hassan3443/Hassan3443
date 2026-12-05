@@ -35,7 +35,7 @@ Portfolio: https://hassan3443.github.io/
 | [Digit Recognition MLP](https://github.com/Hassan3443/digit-recognition-mlp) | A small neural network against logistic regression, k-NN and an SVM on 1,797 handwritten digits | repo |
 | [Breast Cancer Risk Model](https://github.com/Hassan3443/breast-cancer-risk-model) | Model comparison and a recall-focused decision threshold, with the false-alarm cost shown | repo |
 | [WSN Deployment Optimization](https://github.com/Hassan3443/wsn-deployment-optimization) | Sensor deployment with a Genetic Algorithm and a Memetic Algorithm | repo |
-| [Pricing Optimization](https://github.com/Hassan3443/pricing-optimization) | Convex, non-convex and restored convex pricing models with CVXPY, on synthetic data | repo |
+| [Pricing Optimization](https://github.com/Hassan3443/pricing-optimization) | Convex, non-convex and restored convex pricing models with CVXPY, on real UCI retail data (541,909 rows) | repo |
 | [Sales Data Analysis](https://github.com/Hassan3443/sales-data-analysis) | Two years of retail sales: trends, RFM segments, cohorts and a forecast backtest | [demo](https://hassan3443.github.io/sales-data-analysis/) |
 | [Data Cleaning Pipeline](https://github.com/Hassan3443/data-cleaning-pipeline) | Reusable Pandas pipeline that logs every fix | [demo](https://hassan3443.github.io/data-cleaning-pipeline/) |
 | [SQL Business Analytics](https://github.com/Hassan3443/sql-business-analytics) | SQLite sales database with 21 queries, including window functions, an ERD and tests | [demo](https://hassan3443.github.io/sql-business-analytics/) |
